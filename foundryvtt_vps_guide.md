@@ -811,3 +811,5 @@ sudo nano options.json
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/e8f62bd3-b417-4e8c-8dfd-c60ea831afd9" />
 
 Пользуйтесь, наслаждайтесь, играйте и водите игры! А если есть вопросы по руководству или нужна помощь с настройкой, то не стесняйтесь мне их задавать! Постараюсь помочь каждому по мере возможностей =)
+
+<img width="503" height="325" alt="image" src="https://github.com/user-attachments/assets/d897e2c4-c2ae-4545-b5ce-8e24509d8517" />
