@@ -1,6 +1,6 @@
 Всем доброго времени суток! С вами Mik! Здесь вы можете найти различные пошаговые инструкции и руководства по различным способам сетевой настройки FoundryVTT и обеспечению доступа к нему для ваших игроков. На данный момент доступны и поддерживаются в актуальном состоянии:
 
-- [Подробное пошаговое руководство по настройке FoundryVTT на внешних арендованных серверах (VPS/VDS)](https://github.com/Mikkidez/foundryvtt_network_guides/blob/main/foundryvtt_vps_guide.md)
+- [Подробное пошаговое руководство по настройке FoundryVTT на внешних арендованных серверах (VPS/VDS-сервер)](https://github.com/Mikkidez/foundryvtt_network_guides/blob/main/foundryvtt_vps_guide.md)
 - [Подробное пошаговое руководство по настройке FoundryVTT на вашем ПК (self-hosting)](https://github.com/Mikkidez/foundryvtt_network_guides/blob/main/self_hosted_foundryvtt.md)
 - [Руководство по созданию бэкапов и переносу файлов (для VPS/VDS-серверов)](https://github.com/Mikkidez/foundryvtt_network_guides/blob/main/backup_vps_guide.md)
 - [Руководство по обновлению версий NodeJS (для VPS/VDS-серверов)](https://github.com/Mikkidez/foundryvtt_network_guides/blob/main/nodejs_update_vps_guide.md)
